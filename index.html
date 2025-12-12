@@ -2,51 +2,56 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cafe Menu</title>
-    <!-- Google Fonts -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Premium Digital Menu for our Cafe">
+    <title>Cafe Digital Menu</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Preload critical fonts or assets if needed -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
-    <!-- Main Styles -->
-    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <!-- Sticky Header -->
-    <header class="sticky-header">
-        <div class="container header-content">
+    <header class="site-header">
+        <div class="container">
             <div class="logo-area">
-                <div class="logo-placeholder"></div>
-                <h1 class="cafe-name" contenteditable="true">The Daily Grind</h1>
+                <!-- Editable Text or Logo Image -->
+                <h1 class="cafe-name">The Artisan Cafe</h1>
             </div>
-            <!-- Category Navigation -->
-            <nav class="category-nav">
-                <ul id="category-list">
-                    <!-- Categories injected by JS -->
-                </ul>
+            
+            <!-- Horizontal Scroll Navigation -->
+            <nav id="category-nav" class="category-nav">
+                <!-- Javascript will populate this -->
+                <button class="category-btn active">Loading...</button>
             </nav>
         </div>
     </header>
 
-    <!-- Main Content -->
+    <!-- Main Content Area -->
     <main class="container" id="menu-container">
-        <!-- Menu sections injected by JS -->
+        <!-- Javascript will populate menu sections here -->
+        <div class="loading">Loading Menu...</div>
     </main>
 
     <!-- Footer -->
     <footer class="site-footer">
-        <div class="container">
-            <p class="contact-placeholder">123 Coffee St, Brew City</p>
-            <div class="social-icons">
-                <span>Insta</span>
-                <span>FB</span>
-                <span>Tw</span>
+        <div class="container footer-content">
+            <div class="footer-info">
+                <p>📍 123 Coffee Lane, Brew City</p>
+                <p>📞 (555) 123-4567</p>
+                <p>🕒 Mon-Sun: 7am - 8pm</p>
             </div>
+            <div class="social-links">
+                <a href="#" class="social-icon" aria-label="Instagram"></a>
+                <a href="#" class="social-icon" aria-label="Facebook"></a>
+            </div>
+            <p style="margin-top: 1rem; font-size: 0.8rem; opacity: 0.7;">&copy; 2024 The Artisan Cafe</p>
         </div>
     </footer>
 
-    <!-- Main Script -->
+    <!-- Scripts -->
     <script src="script.js"></script>
 </body>
 </html>
