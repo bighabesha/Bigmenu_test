@@ -1,10 +1,52 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Digital Menu Test</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Menu</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1 style="font-family:sans-serif;">Hello BigHabesha! Your deployment works 🎉</h1>
-  <p>This is a test page for your digital menu hosting.</p>
+
+    <!-- Sticky Header -->
+    <header class="sticky-header">
+        <div class="container header-content">
+            <div class="logo-area">
+                <div class="logo-placeholder"></div>
+                <h1 class="cafe-name" contenteditable="true">The Daily Grind</h1>
+            </div>
+            <!-- Category Navigation -->
+            <nav class="category-nav">
+                <ul id="category-list">
+                    <!-- Categories injected by JS -->
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container" id="menu-container">
+        <!-- Menu sections injected by JS -->
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <p class="contact-placeholder">123 Coffee St, Brew City</p>
+            <div class="social-icons">
+                <span>Insta</span>
+                <span>FB</span>
+                <span>Tw</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main Script -->
+    <script src="script.js"></script>
 </body>
 </html>
